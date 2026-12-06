@@ -4,17 +4,17 @@
 
 <h1>Olá, eu sou o Brendon 👋</h1>
 
-<h3>Analista de Dados | Business Intelligence & Analytics</h3>
+<h3>Analista de Dados | Business Intelligence</h3>
 
 <br>
 
-<img src="https://img.shields.io/badge/-Brasil-009739?style=flat&logo=googlemaps&logoColor=white" alt="Localização" />
+<img src="https://img.shields.io/badge/-Santos%2FSP-009739?style=flat&logo=googlemaps&logoColor=white" alt="Localização" />
 &nbsp;
 <img src="https://img.shields.io/badge/Status-Aberto%20a%20oportunidades-success?style=flat" alt="Status" />
 
 <br><br>
 
-<p>📊 Transformo dados brutos em decisões de negócio através de Business Intelligence, modelagem de dados e storytelling executivo.</p>
+<p>📊 Transformo dados brutos em decisões de negócio com SQL, modelagem dimensional e Power BI.</p>
 
 <br>
 
@@ -28,11 +28,15 @@
 
 <br>
 
+Atuo como **Assistente de BI na EBCO Techscan**, empresa de inspeção de contêineres e operação logística. No dia a dia integro dados do ERP TOTVS, desenvolvo e mantenho dashboards em Power BI, extraio dados com SQL e automatizo rotinas com Power Automate e Python. Antes disso, atuei em suporte N2 e infraestrutura de TI.
+
+<br>
+
 - 🎓 Bacharel em Sistemas de Informação
-- 📈 Foco em **modelagem de dados**, **construção de KPIs** e **dashboards executivos**
-- 🧩 Gosto de transformar problemas de negócio em modelos analíticos (Star Schema, DAX, métricas de impacto financeiro)
-- 🌱 Em constante evolução: Python para análise de dados, SQL avançado e boas práticas de visualização
-- 🎯 Construindo este portfólio como prova prática das minhas competências para conquistar minha primeira vaga na área de dados
+- 🗄️ **SQL** (T-SQL, CTEs, Window Functions, JOINs), **modelagem dimensional** (Star Schema) e **ETL** em Python
+- 📈 **Power BI**: DAX, Power Query, Power BI Service e storytelling executivo
+- ⚙️ **Automação**: Power Automate, Python (pandas, Streamlit), IA generativa
+- 🎯 Em transição de carreira para dados, com foco em BI e análise
 
 <br>
 
@@ -53,25 +57,7 @@
   &nbsp;
   <img src="https://img.icons8.com/?size=50&id=117561&format=png&color=000000" alt="Excel" title="Excel" />
   &nbsp;
-  <img src="https://img.icons8.com/?size=50&id=zfHRZ6i1Wg0U&format=png&color=000000" alt="Figma" title="Figma" />
-  &nbsp;
   <img src="https://img.icons8.com/?size=50&id=62856&format=png&color=000000" alt="Git" title="Git" />
-</p>
-
-<br>
-
----
-
-<br>
-
-### 📬 Contato
-
-<br>
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/brendongomessantos/" target="_blank">
-    <img src="https://img.icons8.com/?size=50&id=13930&format=png&color=000000" alt="LinkedIn" />
-  </a>
 </p>
 
 <br>
@@ -90,23 +76,23 @@
 
 **[📦 Análise de E-commerce Brasileiro — Olist](https://github.com/BrendonSantos7/analise-ecommerce-olist)**
 
-*Meu projeto mais completo até agora: pela primeira vez trabalhei com Python e dados reais de uma empresa brasileira.*
+*Pipeline completo, do dado bruto ao dashboard executivo, sobre dados reais de e-commerce brasileiro.*
 
-Neste projeto construí um pipeline de dados completo usando o dataset real da Olist — maior marketplace do Brasil — com ~100 mil pedidos entre 2016 e 2018. Do dado bruto ao dashboard executivo, passando por ETL, modelagem dimensional e SQL avançado.
-
-<br>
-
-- **🔹 O Desafio:** Unificar 9 tabelas brutas em um modelo analítico estruturado capaz de responder perguntas reais de negócio sobre vendas, logística e satisfação de clientes.
-- **💡 A Solução:** ETL em Python (pandas + SQLAlchemy), modelagem dimensional no SQL Server com Esquema Estrela (5 tabelas, 248k linhas), queries avançadas em T-SQL com CTEs e Window Functions, e dashboard executivo no Power BI com DAX, tooltips interativos e navegação entre páginas.
-- **🚀 O Impacto:** Identificou que estados do Nordeste pagam frete 2-3x maior que SP com prazo 2,5x mais longo — correlação direta com menor satisfação dos clientes. A Black Friday de 2017 gerou +52% de crescimento, confirmando padrões de sazonalidade para o planejamento comercial.
+Neste projeto construí um pipeline de dados ponta a ponta usando o dataset público da Olist — maior marketplace do Brasil — com cerca de 100 mil pedidos entre 2016 e 2018.
 
 <br>
 
-[![Visão Geral Olist](https://github.com/BrendonSantos7/analise-ecommerce-olist/raw/main/prints/01_visao_geral.png)](SEU_LINK_POWERBI_AQUI)
+- **🔹 O Desafio:** Unificar 9 tabelas brutas em um modelo analítico capaz de responder perguntas reais de negócio sobre vendas, logística e satisfação de clientes.
+- **💡 A Solução:** ETL em Python (pandas + SQLAlchemy), modelagem dimensional no SQL Server com Esquema Estrela (5 tabelas, 248.927 linhas), queries em T-SQL com CTEs e Window Functions, e dashboard de 4 páginas no Power BI com 15 medidas DAX.
+- **🚀 O Resultado:** Estados do Nordeste pagam frete 2 a 3x maior que SP com prazo até 2,5x mais longo, o que acompanha a queda na nota de avaliação (SP: 8 dias e nota 4,13 contra MA: 21 dias e nota 3,70). A Black Friday de 2017 cresceu +52% sobre o mês anterior.
 
 <br>
 
-🔗 **[Ver Repositório](https://github.com/BrendonSantos7/analise-ecommerce-olist)** · 📊 **[Acessar Dashboard Interativo](SEU_LINK_POWERBI_AQUI)**
+[![Visão Geral Olist](https://github.com/BrendonSantos7/analise-ecommerce-olist/raw/main/prints/01_visao_geral.png)](https://app.powerbi.com/view?r=eyJrIjoiNzRhNzRlNDEtYTA5NS00MzYzLTlhNTktMWFhYjIyZDg4MGYyIiwidCI6ImFkOGRhY2IwLWU2OTgtNDJkZC04ODY2LWFkYWRkZTQ3MTEwZCJ9)
+
+<br>
+
+🔗 **[Ver Repositório](https://github.com/BrendonSantos7/analise-ecommerce-olist)** · 📊 **[Acessar Dashboard Interativo](https://app.powerbi.com/view?r=eyJrIjoiNzRhNzRlNDEtYTA5NS00MzYzLTlhNTktMWFhYjIyZDg4MGYyIiwidCI6ImFkOGRhY2IwLWU2OTgtNDJkZC04ODY2LWFkYWRkZTQ3MTEwZCJ9)**
 
 <br>
 
@@ -118,17 +104,15 @@ Neste projeto construí um pipeline de dados completo usando o dataset real da O
 <!-- PROJETO 2 — PEOPLE ANALYTICS                                 -->
 <!-- ============================================================ -->
 
-**[👥 People Analytics — Diagnóstico Estratégico de Turnover e Retenção](https://github.com/BrendonSantos7/projeto-rh-analytics)**
+**[👥 People Analytics — Diagnóstico de Turnover e Retenção](https://github.com/BrendonSantos7/projeto-rh-analytics)**
 
-*Como o RH pode parar de apenas relatar demissões e começar a prever e evitar perdas financeiras?*
-
-Neste projeto desenvolvi uma solução completa para identificar as causas raízes da evasão de talentos de uma empresa.
+*Como transformar sete bases de RH em um diagnóstico de rotatividade e custo financeiro.*
 
 <br>
 
-- **🔹 O Desafio:** Consolidar 7 bases de dados distintas de RH para criar uma visão unificada e estratégica do capital humano.
-- **💡 A Solução:** Arquitetura de dados em Star Schema, inteligência de tempo em DAX para prever picos de saída e prototipação de UI/UX no Figma para garantir navegação intuitiva.
-- **🚀 O Impacto:** O painel mapeou um impacto financeiro crítico de **R$ 3,90 milhões** em saídas voluntárias, permitindo aos gestores ações corretivas baseadas em dados, não em intuição.
+- **🔹 O Desafio:** Consolidar 7 bases distintas de RH (funcionários, desligamentos, desempenho, folha, absenteísmo, recrutamento e treinamentos) em uma visão única.
+- **💡 A Solução:** Modelo Star Schema no Power BI, medidas em DAX para turnover e inteligência de tempo, e layout executivo prototipado no Figma.
+- **🚀 O Resultado:** Turnover de 50,2% no Atendimento contra 31,1% da média geral; 58% das saídas ocorrem antes de 1 ano de casa; alta de 136,3% nos desligamentos (267 casos) e impacto estimado de R$ 3,9 milhões — reduzir 5% evitaria cerca de R$ 200 mil.
 
 <br>
 
@@ -145,18 +129,18 @@ Neste projeto desenvolvi uma solução completa para identificar as causas raíz
 <br>
 
 <!-- ============================================================ -->
-<!-- PROJETO 3 — FINANÇAS                                         -->
+<!-- PROJETO 3 — CONTROLE FINANCEIRO                              -->
 <!-- ============================================================ -->
 
-**[💰 Solução End-to-End de Analytics — Finanças Corporativas/Pessoais](https://github.com/BrendonSantos7/Controle-Financeiro)**
+**[💰 Controle Financeiro — SQL Server + Power BI](https://github.com/BrendonSantos7/Controle-Financeiro)**
 
-*Um projeto que comprova domínio de ponta a ponta: desde a modelagem física em banco relacional até a entrega de valor visual.*
+*Modelagem dimensional e análise de 12 meses de finanças pessoais, com foco em onde o dinheiro é gasto.*
 
 <br>
 
-- **🔹 O Desafio:** Eliminar a dependência de planilhas manuais isoladas e criar um ecossistema de dados estruturado, seguro e escalável para análises financeiras.
-- **💡 A Solução:** Data Warehouse local no SQL Server com regras de negócio direto no banco, modelagem dimensional e conexão direta com o Power BI para visualização de KPIs.
-- **🚀 O Impacto:** Dashboard com clareza instantânea sobre saúde do caixa, cruzando receitas, despesas e saldo com análises de tendências — provando capacidade de integrar Back-end (banco de dados) e Front-end (BI).
+- **🔹 O Desafio:** Consolidar 12 meses de movimentações financeiras em um modelo que respondesse, com SQL, para onde o dinheiro vai por categoria, por forma de pagamento e ao longo do tempo.
+- **💡 A Solução:** Modelo dimensional no SQL Server (tabela fato de transações e dimensões de apoio), consultas analíticas em T-SQL e dashboard publicado no Power BI Service.
+- **🚀 O Resultado:** Moradia e Alimentação concentraram mais de 70% das despesas do ano, e o saldo se manteve positivo em todos os meses analisados.
 
 <br>
 
@@ -172,9 +156,21 @@ Neste projeto desenvolvi uma solução completa para identificar as causas raíz
 
 <br>
 
+### 📬 Contato
+
+<br>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/brendongomessantos/" target="_blank">
+    <img src="https://img.icons8.com/?size=50&id=13930&format=png&color=000000" alt="LinkedIn" title="LinkedIn" />
+  </a>
+</p>
+
+<br>
+
 <div align="center">
 
-<p><i>Portfólio em constante evolução — novos projetos com foco em Python e SQL avançado sendo construídos. 🚧</i></p>
+<p><i>Todos os projetos acima têm o dashboard publicado e podem ser abertos direto no navegador.</i></p>
 
 <br>
 
